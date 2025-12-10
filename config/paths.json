@@ -1,0 +1,44 @@
+{
+  "base_dir": "..",
+  "assets": {
+    "root": "../assets",
+    "icons": "../assets/icons",
+    "images": "../assets/images",
+    "styles": "../assets/styles"
+  },
+  "config": {
+    "root": "../config",
+    "db_config": "../config/db_config.json",
+    "app_settings": "../config/app_settings.json",
+    "paths": "../config/paths.json"
+  },
+  "models": {
+    "root": "../model"
+  },
+  "views": {
+    "root": "../view",
+    "components": "../view/components",
+    "pages": "../view/pages"
+  },
+  "controllers": {
+    "root": "../controller"
+  },
+  "utils": {
+    "root": "../utils"
+  },
+  "exports": {
+    "reports": "../exports/reports",
+    "backups": "../exports/backups",
+    "logs": "../logs"
+  },
+  "temp": {
+    "root": "../temp"
+  },
+  "logs": {
+    "dir": "../logs",
+    "app_log": "../logs/app.log",
+    "errors_log": "../logs/errors.log",
+    "access_log": "../logs/access.log"
+  },
+  "logs_dir": "../logs" 
+}

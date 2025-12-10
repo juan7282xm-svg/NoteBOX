@@ -1,0 +1,36 @@
+
+# NoteBox - Sistema de Gestión de Inventario
+# Dependencias del proyecto
+
+# Base de datos
+mysql-connector-python==8.2.0
+
+# Interfaz gráfica (incluido en Python)
+# tkinter - viene instalado por defecto con Python
+
+# Utilidades de fecha y hora (incluido en Python)
+# datetime - viene instalado por defecto
+
+# JSON (incluido en Python)
+# json - viene instalado por defecto
+
+# Sistema operativo (incluido en Python)
+# os - viene instalado por defecto
+
+# Expresiones regulares (incluido en Python)
+# re - viene instalado por defecto
+
+# Para generación de reportes PDF / imágenes
+reportlab==4.0.7
+pillow==10.1.0
+
+# Exportar a Excel
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+
+# Gráficos / análisis
+matplotlib==3.8.2
+pandas==2.1.4
+
+# Selector visual de fechas (opcional pero recomendado)
+tkcalendar==1.6.4
